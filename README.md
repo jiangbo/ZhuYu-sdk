@@ -21,7 +21,7 @@
 的系统占位库描述目标系统提供的接口，应用运行时使用目标系统的真实系统库。
 
 各目录中的 `SOURCE.txt` 记录材料来源和维护方式，`FILES.txt` 记录提取文件。
-上游许可证和版权声明随材料保留。
+材料内原有的版权和许可声明以文件内容为准。各平台的许可说明见文末。
 
 ## 与 ZhuYu 的分工
 
@@ -135,6 +135,9 @@ GitHub Actions 会打包标签对应的仓库内容，创建 Release 并上传�
 
 ## 许可证
 
-本仓库自有代码使用 [LICENSE](LICENSE) 中的许可证。
-收录的头文件、JAR 和其他上游材料遵循各自的许可证，详见对应目录中的
-版权声明、`NOTICE`、`licenses/` 和其他许可文件。
+根目录的 MIT 许可证仅适用于本仓库自有代码。见 [LICENSE](LICENSE)。
+
+头文件、链接材料、JAR 和其他上游材料的使用及再分发须遵循各自适用的条款。
+本仓库不授予这些材料的额外许可。Apple 和 Microsoft 材料的来源与适用条款见
+[macOS NOTICE](macos/NOTICE.txt)、[iOS NOTICE](ios/NOTICE.txt) 和
+[Windows NOTICE](windows/NOTICE.txt)。其他平台见相应目录中的许可文件。

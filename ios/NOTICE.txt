@@ -1,0 +1,11 @@
+本目录的头文件、libSystem.tbd 和 SDK 元数据分别来自 Apple 的
+iPhoneOS17.0.sdk 和 iPhoneSimulator17.0.sdk。
+提取方式见同目录的 SOURCE.txt，文件来源见真机和模拟器各自的 FILES.txt。
+
+Apple SDK 专有材料的版权归 Apple Inc. 所有。
+原始头文件中的版权与许可声明按原样保留，第三方权利以原有声明为准。
+使用和再分发须遵循适用的 Apple SDK 条款及各文件的独立许可条款。
+本仓库的 MIT 许可证仅适用于本仓库自有代码。本仓库不授予额外许可。
+
+Apple 官方《Xcode and Apple SDKs Agreement》
+https://www.apple.com/legal/sla/docs/xcode.pdf
