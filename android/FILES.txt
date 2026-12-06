@@ -16,6 +16,7 @@ usr/include/alloca.h
 usr/include/android/api-level.h
 usr/include/android/asset_manager.h
 usr/include/android/choreographer.h
+usr/include/android/configuration.h
 usr/include/android/data_space.h
 usr/include/android/hardware_buffer.h
 usr/include/android/input.h

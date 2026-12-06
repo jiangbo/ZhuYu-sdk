@@ -13,6 +13,7 @@
     "android/api-level.h": "bc37140b1a3a18903f8ef2cb4e15df3e941bf80f22d75c10e14f4f2eefa45622",
     "android/asset_manager.h": "cb845cb8b5ad4154311129103e3eb17bcdc67d6b1476da8bd0fe274a28a8ab91",
     "android/choreographer.h": "a181b276d0672cae53111845fa5c8a8197e3cc0b9eadd1f7d46e0ff9cb6bc03a",
+    "android/configuration.h": "875ffbed98e906a67d0f654bc7131611fa3281b196b55041196694a8be1fabee",
     "android/data_space.h": "75e7d509baf6b12e609b70757f451939db2b66cb3281069eafeb19ffe406177b",
     "android/hardware_buffer.h": "65ca83bdaea6c505f0636851c41b141b113066a04a2affea18d2303252480de8",
     "android/input.h": "3fe3b472c1886fa8ffb21aa1391288c1138e6839b994488b4e4ac7a0ec78d803",
